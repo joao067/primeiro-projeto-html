@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Login</title>
+</head>
+
+<body>
+
+    <h1>Sistema de Login</h1>
+
+    <form>
+
+        <label>Email</label>
+        <br>
+
+        <input type="email" id="email">
+
+        <br><br>
+
+        <label>Senha</label>
+        <br>
+
+        <input type="password" id="senha">
+
+        <br><br>
+
+        <button type="button" onclick="entrar()">
+            Entrar
+        </button>
+
+    </form>
+
+    <script>
+
+        function entrar() {
+
+            let email = document.getElementById("email").value
+
+            let senha = document.getElementById("senha").value
+
+            alert("Email: " + email)
+            alert("Senha: " + senha)
+
+        }
+
+    </script>
+
+</body>
+
+</html>

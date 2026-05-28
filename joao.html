@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Login</title>
+</head>
+
+<body>
+
+    <h1>Sistema de Login</h1>
+
+    <form>
+
+    <label>Email</label>
+    <br>
+
+    <input type="email" id="email">
+
+    <br><br>
+
+    <label>Senha</label>
+    <br>
+
+    <input type="password" id="senha">
+<input type="checkbox" onclick="mostrarSenha()">
+    Mostrar senha
+
+    <br><br>
+
+    <button type="button" onclick="entrar()">
+    Entrar
+    </button>
+
+    </form>
+
+    <script>
+
+        function mostrarSenha(){
+
+            let campoSenha = document.getElementById("senha")
+
+            if (campoSenha.type == "password"){
+
+                campoSenha.type = "text"
+
+            } else {
+
+                campoSenha.type = "password"
+
+            }
+
+
+         }
+        function entrar() {
+
+            let email = document.getElementById("email"). value
+            let senha = document.getElementById("senha"). value
+
+            alert("Email: "+ email)
+            alert("Senha: "+ senha)
+
+        }
+    </script>
+    <script>
+
+        function entrar(){
+
+            let email = document.getElementById("email").value
+
+            let senha = document.getElementById("senha").value
+
+            let emailCorreto = "admin@gmail.com"
+
+            let senhaCorreta = "123456"
+
+            if(email== emailCorreto && senha== senhaCorreta){
+
+                alert("Login realizado")
+
+            } else {
+
+                alert("Email ou senha incorretos")
+
+            }
+
+        }
+    </script>
+    
+    <style>
+
+body{
+    font-family: Arial;
+    background: #f0f0f0;
+    text-align: center;
+    margin-top: 100px;
+}
+
+input{
+    width: 250px;
+    padding: 10px;
+
+}
+
+button{
+    padding: 10px 20px;
+    background: blue;
+    color: white;
+    border: none;
+}
+
+    </style>
+
+</body>
+
+</html>
